@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">TypeDot</string>
+    <color name="launcher_background">#080808</color>
+    <style name="AutoTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#080808</item>
+        <item name="android:colorAccent">#FF3333</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

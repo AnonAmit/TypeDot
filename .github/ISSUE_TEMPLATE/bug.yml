@@ -1,0 +1,43 @@
+name: Bug report
+description: Report a reproducible problem with TypeDot on Android.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is a public issue. Use sample text in Playground. Keep API keys, messages, contact names, clipboard contents and full system logs private.
+  - type: input
+    id: version
+    attributes:
+      label: TypeDot version
+      description: Open Settings → About.
+      placeholder: 0.1.6-beta.1
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Android version and device model
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce with sample text
+      placeholder: |
+        1. Open Playground.
+        2. Type "See you at six".
+        3. Tap Improve.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What did you expect and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: code
+    attributes:
+      label: Optional error category or HTTP status
+      description: Include only a short error code. Leave account details out.
