@@ -31,7 +31,7 @@ jobs:
         run: ./gradlew :app:lintDebug
       - name: Debug APKs
         run: ./gradlew :app:assembleDebug :app:assembleDebugAndroidTest
-      - uses: actions/upload-artifact@v6
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: TypeDot-checks
