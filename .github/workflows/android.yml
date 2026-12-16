@@ -16,7 +16,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - uses: gradle/actions/setup-gradle@v5
+      - uses: gradle/actions/setup-gradle@v6
       - run: sdkmanager "platforms;android-37.2" "build-tools;37.0.0"
       - name: Check Android regex compatibility
         run: python3 tools/check_android_regex.py
